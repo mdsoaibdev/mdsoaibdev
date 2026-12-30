@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 270" width="1000" height="270" role="img" aria-label="Md Soaib, full-stack web and app developer, founder of ilmCode Technologies">
+<defs>
+<linearGradient id="bg" x2="1" y2="0.4"><stop stop-color="#0b1729"/><stop offset="1" stop-color="#103749"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#78bfff"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#93e9ef" opacity=".25"/></pattern>
+<clipPath id="typing"><rect width="465" height="48" class="reveal"/></clipPath>
+<style>@media (prefers-reduced-motion:no-preference){.reveal{animation:type 8s steps(30,end) infinite}.cursor{animation:blink 1s steps(2,end) infinite}}@keyframes type{0%{width:0}35%,95%{width:465px}100%{width:0}}@keyframes blink{50%{opacity:0}}</style>
+</defs>
+<rect width="1000" height="270" rx="22" fill="url(#bg)"/>
+<path fill="url(#dots)" d="M620 0H980Q1000 0 1000 22V248Q1000 270 978 270H620Z"/>
+<g transform="translate(805 134)" fill="none" stroke="url(#ink)">
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(-35)" opacity="0.13"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(-30)" opacity="0.17"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(-25)" opacity="0.21"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(-20)" opacity="0.24"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(-15)" opacity="0.28"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(-10)" opacity="0.32"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(-5)" opacity="0.36"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(0)" opacity="0.40"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(5)" opacity="0.43"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(10)" opacity="0.47"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(15)" opacity="0.51"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(20)" opacity="0.55"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(25)" opacity="0.59"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(30)" opacity="0.62"/>
+<rect x="-105" y="-84" width="210" height="168" rx="44" transform="rotate(35)" opacity="0.66"/>
+<path d="M-37 -23L-63 0L-37 23M37 -23L63 0L37 23M12 -40L-12 40" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="52" y="61" fill="#5eead4" font-size="18" font-weight="600" letter-spacing="3">FOUNDER · ilmCode Technologies</text>
+<text x="48" y="149" font-size="82" fill="#f8fafc" font-weight="700" letter-spacing="-3">Md Soaib</text></g>
+<g transform="translate(52 180)" font-family="monospace" font-size="25"><text y="30" fill="#5eead4" class="cursor">&gt;_</text><g transform="translate(48)" clip-path="url(#typing)"><text y="30" fill="#d5e5f7" textLength="450" lengthAdjust="spacingAndGlyphs">Full-stack web &amp; app developer</text></g></g>
+</svg>
